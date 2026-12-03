@@ -385,7 +385,7 @@ function Verifood() {
             Built for people who care about quality but don't have time to decode every label. No jargon. No greenwashing. Just clarity.
           </p>
           <div style={{ display: 'flex', gap: '16px', flexWrap: 'wrap' }}>
-            <a href="https://github.com/belleaitest-png/VeriFood" target="_blank" rel="noreferrer" style={orangeBtn}>
+            <a href="https://github.com/annabellebody/VeriFood" target="_blank" rel="noreferrer" style={orangeBtn}>
               Try Verifood
             </a>
             <a href="#contact" style={outlineBtn}>Partner With Us</a>
