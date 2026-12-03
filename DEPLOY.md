@@ -8,11 +8,11 @@ These instructions push the new site to GitHub and auto-deploy to Vercel.
 
 1. **Clone the existing repo locally** (skip if you already have it):
    ```bash
-   git clone https://github.com/belleaitest-png/Personal_Website_Builder.git
+   git clone https://github.com/annabellebody/Personal_Website_Builder.git
    cd Personal_Website_Builder
    ```
 
-2. **Confirm Vercel is connected to this repo** — log in at vercel.com, open the project, and confirm the GitHub repo is `belleaitest-png/Personal_Website_Builder`.
+2. **Confirm Vercel is connected to this repo** — log in at vercel.com, open the project, and confirm the GitHub repo is `annabellebody/Personal_Website_Builder`.
 
 3. **Confirm the Resend API key is set in Vercel:**
    - Vercel Dashboard → Project → Settings → Environment Variables
